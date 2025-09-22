@@ -1,0 +1,19 @@
+input,
+textarea,
+select,
+option {
+  background-color: #34394f10 !important; /* transparent background */
+  border: 1px solid #ccc !important; /* light gray border */
+  padding: 8px 12px !important; /* some padding */
+  border-radius: 6px !important; /* slightly rounded corners */
+  color: #333 !important; /* text color */
+  font-size: 16px !important;
+  outline: none !important; /* remove default focus outline */
+  transition: border-color 0.2s, box-shadow 0.2s !important;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #007bff !important; /* blue border on focus */
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.3) !important; /* subtle glow */
+}

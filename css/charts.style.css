@@ -1,0 +1,56 @@
+/* charts.css */
+.charts {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(350px, 1fr)
+  ); /* flexible columns */
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.chart-card {
+  background: #fff;
+  padding: 50px 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: stretch;
+  height: 330px;
+}
+
+.chart-card h3 {
+  margin-bottom: 18px;
+  color: #151a2d;
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.pie {
+  margin: 0 auto;
+}
+
+/* Responsive: tablets */
+@media (max-width: 1024px) {
+  .charts {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .chart-card {
+    height: 280px;
+    padding: 20px;
+  }
+}
+
+/* Responsive: mobile */
+@media (max-width: 480px) {
+  .chart-card {
+    height: 240px; /* reduced for phones */
+    padding: 15px;
+  }
+  .chart-card h3 {
+    font-size: 1.1rem;
+  }
+}

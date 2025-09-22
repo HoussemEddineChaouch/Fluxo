@@ -1,0 +1,45 @@
+/* layout.css */
+.wrapper {
+  display: flex;
+}
+
+.main-content {
+  flex: 1;
+  padding: 20px;
+  transition: margin-left 0.4s ease;
+  margin-left: 270px;
+}
+
+.sidebar.collapsed ~ .main-content {
+  margin-left: 105px;
+}
+
+.page-header {
+  color: #151a2d;
+}
+
+.page-title {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #151a2d;
+}
+
+.page-subtitle {
+  font-size: 1rem;
+  font-weight: 400;
+  color: #5a5a5a;
+}
+
+.flex-page-header {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .main-content {
+    margin-left: 0;
+    padding: 10px;
+  }
+}
